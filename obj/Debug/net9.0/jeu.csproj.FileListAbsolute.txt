@@ -1,0 +1,14 @@
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\bin\Debug\net9.0\jeu.exe
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\bin\Debug\net9.0\jeu.deps.json
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\bin\Debug\net9.0\jeu.runtimeconfig.json
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\bin\Debug\net9.0\jeu.dll
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\bin\Debug\net9.0\jeu.pdb
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.AssemblyInfoInputs.cache
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.AssemblyInfo.cs
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.csproj.CoreCompileInputs.cache
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.dll
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\refint\jeu.dll
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.pdb
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\jeu.genruntimeconfig.cache
+C:\Users\carolina\OneDrive\Desktop\ifosup\2 año\poo\jeu\obj\Debug\net9.0\ref\jeu.dll
